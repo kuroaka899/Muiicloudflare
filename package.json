@@ -1,0 +1,15 @@
+{
+  "name": "muui",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Muui — web bypass skip link (Linkvertise, Work.ink, Lootlabs, LockR, AdMaven). Made by Mujotz",
+  "scripts": {
+    "dev": "vercel dev",
+    "local": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
