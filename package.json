@@ -1,0 +1,15 @@
+{
+  "name": "muui",
+  "version": "1.4.4",
+  "private": true,
+  "type": "module",
+  "description": "Muui — web bypass skip link (Move2Link, Sub2Unlock, Linkvertise, Work.ink, Lootlabs, Rekonise, Boost.ink, pemendek URL, situs paste, dll). Made by Mujotz",
+  "scripts": {
+    "dev": "vercel dev",
+    "local": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
